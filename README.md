@@ -112,3 +112,5 @@ Instead of wrapping Android inside an LXC container, this setup runs a clean `gl
    ├── Audio (4-Way) : PulseAudio / ALSA ──► SmartPA | 3.5mm | USB-C DAC | TCP
    ├── Wireless      : wmt_* + 64-bit shim ──► wlan0 (NM) & /dev/stpbt ↔ vhci (BlueZ)
    └── Cellular 4G   : ccci_* + 32-bit shim ──► /dev/ttyC0 + DPMAIF (ccmni*)
+
+[U-boot begonia](github.com/pul880471/uboot-begonia)
