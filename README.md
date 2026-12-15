@@ -11,7 +11,7 @@
 ![OS](https://img.shields.io/badge/OS-Devuan%205%20(ARM64)-purple?style=flat-square)
 ![Kernel](https://img.shields.io/badge/Kernel-4.14.356--openela--rc1-green?style=flat-square)
 ![Init](https://img.shields.io/badge/Init-OpenRC-red?style=flat-square)
-![Release](https://img.shields.io/badge/github.com%2Fpul880471%2Fuboot-begonia)
+![Release](https://img.shields.io/badge/github.com%2Fpul880471%2Fuboot-begonia-blue?style=flat-square)
 
 [Overview](#-overview) •
 [Why No Halium?](#%EF%B8%8F-why-no-halium) •
