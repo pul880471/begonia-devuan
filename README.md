@@ -17,8 +17,6 @@
 [Why No Halium?](#%EF%B8%8F-why-no-halium) •
 [Feature Matrix](#%EF%B8%8F-hardware--feature-matrix) •
 [Architecture](#%EF%B8%8F-system-architecture) •
-[Technical Rundown](#-technical-rundown) •
-[Screenshots](#-screenshots) •
 [Disclaimer](#%EF%B8%8F-disclaimer)
 
 </div>
@@ -26,7 +24,7 @@
 ---
 
 > [!IMPORTANT]
-> **Documentation & Research Showcase Only** — There are no GitHub Releases, no rootfs images, no kernel zips, and no downloadable vendor blobs in this repository. Everything here documents a personal hardware bring-up experiment running directly on real hardware.
+> **Documentation & Research Showcase Only** — There are only Kernel and U-Boot release, no rootfs images, and no downloadable vendor blobs in this repository. Everything here documents a personal hardware bring-up experiment running directly on real hardware.
 
 ## ✨ Overview
 
